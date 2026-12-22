@@ -125,3 +125,10 @@ The AI tests use a fake LLM that replays scripted replies, so they need no API k
 - Clear error messages for expected problems (unsupported type, no table, missing column, Tesseract not installed)
 - Unit tests with pytest
 - Dependencies listed in requirements.txt (Python) and packages.txt (system)
+
+## Decisions and problems
+
+- Built an MCP server so AI agents can use my analyser functions as tools.
+- MCP SDK v2 had renamed FastMCP to MCPServer; I read the error, checked
+  the migration guide and updated the import.
+- Tested each tool as plain Python first, before connecting any AI.
